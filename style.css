@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+}
+
+:root{
+    --cor-primaria: rgba(216, 216, 216, 0.527);
+    --cor-secundaria: black;
+    --cor-terciaria: rgb(255, 196, 0);
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background: var();
+    transition: all 0.5s ease-in-out;
+}
+
+body.escuro{
+    background: var(--cor-secundaria);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: max-content;
+    max-width: 90%;
+    height: 150px;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    color: var(--cor-secundaria);
+}
+
+button{
+    background: transparent;
+    border-radius: 20px;
+    font-size: large;
+    border: 2px solid var(--cor-terciaria);
+    padding: 5px 20px;
+    color: var(--cor-secundaria);
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+button.alternar{
+    background: var(--cor-terciaria);
+}
+
+.relogio{
+    width: 100%;
+    height: 100%;
+    background-color: var(--cor-primaria);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(40px);
+}
+
+.relogio span{
+    font-size: 70px;
+    width: 110px;
+    display: inline-block;
+    text-align: center;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+
+.relogio span::after{
+    font-size: 16px;
+    position: absolute;
+    transform: translateX(-50%);
+    bottom: -5px;
+    left: 50%;
+}
+
+#horas::after{
+    content: 'Horas';
+}
+
+#minutos::after{
+    content: 'Minutos';
+}
+
+#segundos::after{
+    content: 'Segundos';
+}
