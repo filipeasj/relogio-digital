@@ -8,18 +8,21 @@
 :root{
     --cor-primaria: rgba(216, 216, 216, 0.527);
     --cor-secundaria: black;
-    --cor-terciaria: rgb(255, 196, 0);
+    --cor-terciaria: rgb(91, 100, 233);
+    --cor-quarternaria: rgb(169, 73, 248);
 }
 
 body{
     width: 100%;
     height: 100vh;
-    background: var();
+    padding: 10px;
     transition: all 0.5s ease-in-out;
+    color: black;
 }
 
 body.escuro{
     background: var(--cor-secundaria);
+    color: white;
 }
 
 .container{
@@ -33,18 +36,22 @@ body.escuro{
     top: 20%;
     left: 50%;
     transform: translate(-50%, 50%);
-    color: var(--cor-secundaria);
 }
 
 button{
-    background: transparent;
+    background: var(--cor-terciaria);
     border-radius: 20px;
     font-size: large;
-    border: 2px solid var(--cor-terciaria);
+    border: none;
     padding: 5px 20px;
     color: var(--cor-secundaria);
     cursor: pointer;
     margin-bottom: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover{
+    background: var(--cor-quarternaria);
 }
 
 button.alternar{
@@ -90,4 +97,26 @@ button.alternar{
 
 #segundos::after{
     content: 'Segundos';
+}
+
+footer.rodape {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.rodape-botao {
+  color: var(--claro);
+  margin: 0 10px;
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+.rodape-botao:hover {
+  color: var(--terciario);
+}
+
+footer.rodape.escuro{
+    color: white;
 }

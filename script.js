@@ -16,6 +16,4 @@ const alternar = document.getElementById('alternar');
 
 alternar.addEventListener('click', function () {
     const escuroAtivo = document.body.classList.toggle('escuro');
-
-    alternar.innerHTML = escuroAtivo ? '🌙' : '☀️';
 });
